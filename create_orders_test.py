@@ -8,7 +8,6 @@ import data
 
 
 def test_get_new_order(track_id):
-    # копирование словаря с телом запроса из файла data, чтобы не потерять данные в исходном словаре
     current_body = data.orders_body.copy()
     # создаем новый заказ
     new_order_response = sender_stand_request.post_new_order(current_body)
