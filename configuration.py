@@ -10,4 +10,4 @@ param = {"order_track": "TRACK123"}
 TRACK_PATH = "/api/v1/orders/track?t={t}/"
 
 # Определить константу для url
-BASE_API_URL = 'https://6e7b665a-d325-4f0b-bb6d-6a731b670c37.serverhub.praktikum-services.ru'
+BASE_API_URL = 'https://2abbcfa4-987f-4584-83b5-9e08f04892ea.serverhub.praktikum-services.ru/'

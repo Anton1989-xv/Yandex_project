@@ -7,7 +7,7 @@ import data
 # эта функция меняет значения в параметре firstName
 
 
-def test_get_new_order(track_id):
+def test_get_new_order():
     current_body = data.orders_body.copy()
     # создаем новый заказ
     new_order_response = sender_stand_request.post_new_order(current_body)
@@ -15,4 +15,4 @@ def test_get_new_order(track_id):
     order_track = new_order_response.json()['track']
     # Выполняем запрос на получение заказа по треку
     order_details = sender_stand_request.get_order_by_track(order_track)
-    assert order_details.status_code == 201
+    assert order_details.status_code == 200
